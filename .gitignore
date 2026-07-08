@@ -1,0 +1,46 @@
+# 环境变量
+.env
+.env.local
+*.env
+
+# 依赖
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# 构建
+dist/
+build/
+*.whl
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+
+# 敏感配置
+config.yaml
+
+# 密钥和凭证
+*.pem
+*.key
+credentials.json
+service-account.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 日志和数据库
+*.log
+*.db
+*.sqlite

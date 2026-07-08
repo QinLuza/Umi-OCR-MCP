@@ -1,0 +1,11 @@
+[project]
+name = "umi-ocr-mcp"
+version = "1.0.0"
+description = "Umi-OCR MCP Server — 本地 OCR 文本提取"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.0.0",
+    "requests>=2.28.0",
+    "PyMuPDF>=1.20.0",
+    "Pillow>=10.0.0",
+]

@@ -1,0 +1,12 @@
+# Umi-OCR MCP 配置文件示例
+# 使用前请复制为 config.yaml 并填写实际路径
+
+mcp_servers:
+  umi_ocr:
+    command: "uv"
+    args:
+      - "run"
+      - "YOUR_PROJECT_PATH\Umi-OCR-MCP\server.py"
+    env:
+      UMI_OCR_URL: "http://127.0.0.1:1224/api/ocr"
+      UMI_OCR_EXE: "YOUR_UMI_OCR_PATH\Umi-OCR.exe"
