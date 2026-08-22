@@ -1,5 +1,7 @@
 # Umi-OCR MCP Server
 
+[简体中文](README.md) | [English](README_EN.md)
+
 通过 MCP 协议将 [Umi-OCR v2](https://github.com/hiroi-sora/Umi-OCR) 本地 OCR 能力暴露给 AI Agent（Hermes、Claude Code、Codex 等）。
 
 自动拉起 Umi-OCR 进程，无需手动启动服务。
